@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+android {
+    namespace 'com.cubecommons.game'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.cubecommons.game'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+}
